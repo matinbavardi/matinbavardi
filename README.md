@@ -31,19 +31,6 @@ Matin's work is driven by a commitment to:
 
 ## Creative Pursuits
 Beyond his technical work, Matin serves as a photographer's assistant at [Soha Studio](https://dslrphoto.myportfolio.com/).  
-He is also engaged in culinary arts, continuously developing his knowledge and professional skills in food safety.
-### Certifications
-- Food Safe Level 1
-- Food Safe Level 2
-- Introduction to Food Microbiology
-- Food Handler Certificate
-- Food Allergen Awareness
-- WHMIS 2025 - GHS
-- Fire & Fire Extinguisher Safety
-- Communication Skills Pathway Training
-- The Respectful Workplace For Employees
-- Violence In The Workplace Awareness
-- Mental Health Awareness
 
 
 ## Recognition
