@@ -30,7 +30,7 @@ Matin's work is driven by a commitment to:
 - Creating ethical, user-respecting social platforms
 
 ## Creative Pursuits
-Beyond his technical work, Matin serves as a photographer's assistant at [Soha Studio](https://dslrphoto.myportfolio.com/).  
+Beyond his technical work, Matin serves as a photographer's assistant at [Soha Photo](https://soha.photo/).  
 
 
 ## Recognition
