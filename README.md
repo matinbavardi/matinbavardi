@@ -11,9 +11,9 @@ As the developer of [Texi](https://playtext.ca/texi), Matin has dedicated over a
 
 ## Educational Background
 * **Physics and Computer Science**  
-  [University of Montreal](https://phys.umontreal.ca/accueil/) 
-* **Clinical Laboratory Science**  
-  [TUMS School of Allied Medical Sciences](https://en.tums.ac.ir/en/department/major/412/clinical-laboratory-sciences-cls-)
+  University of Montreal
+* **Medical Laboratory Technology**  
+  Tehran University of Medical Sciences
 
 
 ## Classroom Resources
