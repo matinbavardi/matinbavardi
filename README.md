@@ -1,6 +1,6 @@
 # Matin Bavardi
 
-Matin is the Co-founder of [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/) dedicated to preserving digital knowledge through innovative plain-text solutions.
+Matin is a software engineer and Android developer at [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/) dedicated to preserving digital knowledge through innovative plain-text solutions.
 
 ## Public Benefit Initiatives
 * [Texi](https://texi.app/)
