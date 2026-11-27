@@ -6,12 +6,7 @@ For more than a decade he has been the sole software engineer behind a productio
  
 ## Work with Matin
 Small companies often need one person who can own an Android app, a web app, and the platform behind them from A to Z. Matin works as an independent contractor and sole software engineer for exactly that kind of project.
- 
-* Android: Kotlin, Jetpack Compose, Room, Firebase
-* Web and backend: JavaScript, PHP, MySQL, Python
-* Monetization, testing, release, and long-term maintenance
-You can reach him by email at [matin.bavardi@gmail.com](mailto:matin.bavardi@gmail.com), or find him on [GitHub](https://github.com/matinbavardi) and [LinkedIn](https://www.linkedin.com/in/matin-bavardi).
- 
+
 ## Educational Background
 * **Physics and Computer Science**  
   University of Montreal
