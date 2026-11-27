@@ -16,6 +16,8 @@ Small companies often need one person who can own an Android app, a web app, and
 Over decades, approximately 30,000 pages of educational notes were prepared by Matin in English, French, and Persian. These resources were provided to students and served as the foundation of his pedagogical approach for many years. The writings are divided into two main sections: 
 * [Mathematics](https://github.com/matinbavardi/cafeplanck?tab=readme-ov-file#mathematics)
 * [Physics](https://github.com/matinbavardi/cafeplanck?tab=readme-ov-file#physics)
+
+
 ## Creative Pursuits
 Beyond his technical work, Matin serves as a photographer's assistant at [Soha Photo](https://soha.photo/).  
  
