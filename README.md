@@ -2,7 +2,7 @@
  
 Matin is a software engineer and Android developer at [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/) dedicated to preserving digital knowledge through innovative plain-text solutions.
  
-For more than a decade he has been the sole software engineer behind a production Android app, and he builds the web app, the backend, and the monetization around it as well. He works as an independent contractor, taking a product from the first idea to the app store and the browser, and staying on to maintain it.
+For more than a decade he has been the sole software engineer behind a production Android app, and he builds the web app, the back-end, and the monetization around it as well. He works as an Independent Contractor(IC), taking a product from the first idea to the app store and the browser, and staying on to maintain it.
  
 ## Work with Matin
 Small companies often need one person who can own an Android app, a web app, and the platform behind them from A to Z. Matin works as an independent contractor and sole software engineer for exactly that kind of project.
