@@ -4,16 +4,13 @@ Matin is a software engineer and Android developer at [PlayText Software Inc.](h
  
 For more than a decade he has been the sole software engineer behind a production Android app, and he builds the web app, the back-end, and the monetization around it as well. He works as an Independent Contractor(IC), taking a product from the first idea to the app store and the browser, and staying on to maintain it.
  
-## Work with Matin
-Small companies often need one person who can own an Android app, a web app, and the platform behind them from A to Z. Matin works as an independent contractor and sole software engineer for exactly that kind of project.
-
 ## Educational Background
 * **Physics and Computer Science**  
   University of Montreal
 * **Medical Laboratory Technology**  
   Tehran University of Medical Sciences
 ## Classroom Resources
-Over decades, approximately 30,000 pages of educational notes were prepared by Matin in English, French, and Persian. These resources were provided to students and served as the foundation of his pedagogical approach for many years. The writings are divided into two main sections: 
+Over decades, approximately 30,000 pages of educational notes were prepared by Matin. These resources were provided to students and served as the foundation of his pedagogical approach for many years. The writings are divided into two main sections: 
 * [Mathematics](https://github.com/matinbavardi/cafeplanck?tab=readme-ov-file#mathematics)
 * [Physics](https://github.com/matinbavardi/cafeplanck?tab=readme-ov-file#physics)
 
