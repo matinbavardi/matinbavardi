@@ -1,6 +1,6 @@
 # Matin Bavardi
 
-Matin is a software engineer and Android developer at [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/) dedicated to preserving digital knowledge through innovative plain-text solutions.
+Matin is the principal software engineer and Android developer at [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/) dedicated to preserving digital knowledge through innovative plain-text solutions.
 
 For 13 years he has been the sole software engineer behind a production Android app, and he builds the web app and the back-end. He works as an Independent Contractor (I.C.) directly with the product owner and a UI/UX designer, taking a product from the first idea to the app store and the browser, and staying on to maintain it.
 
