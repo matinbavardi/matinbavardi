@@ -19,9 +19,10 @@ Over decades, approximately 30,000 pages of educational notes were prepared by M
 ## Creative Pursuits
 Beyond his technical work, Matin serves as a photographer's assistant at [Soha Photo](https://soha.photo/).  
 
-
+<!--
 ## Recognition
 [Honour medal of Foreign Affairs](http://www.france-phaleristique.com/medaille_honneur_affaires_etrangeres.htm) - France    
 December 2001   
 Issued by France Prime Minister Jean-Pierre Raffarin, on the proposal of the Ministry of Foreign Affairs.   
 > This prestigious award is a French decoration, created at the beginning of the Third Republic, to reward outstanding services to the French cause, and to recognize acts of courage and devotion to duties performed for French citizens outside of France.
+-->
