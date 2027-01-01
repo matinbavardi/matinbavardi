@@ -1,5 +1,5 @@
 # Matin Bavardi
-**Co-Founder and Chief Technology Officer, PlayText Software Inc.**
+**Co-Founder and CTO, PlayText Software Inc.**
 
 Architect of systems that ship.
 
