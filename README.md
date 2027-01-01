@@ -1,28 +1,24 @@
 # Matin Bavardi
+**Co-Founder and Chief Technology Officer, PlayText Software Inc.**
 
-Matin is the principal software engineer and Android developer at [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/) dedicated to preserving digital knowledge through innovative plain-text solutions.
+Architect of systems that ship.
 
-For 13 years he has been the sole software engineer behind a production Android app, and he builds the web app and the back-end. He works as an Independent Contractor (I.C.) directly with the product owner and a UI/UX designer, taking a product from the first idea to the app store and the browser, and staying on to maintain it.
+Matin Bavardi turns ideas into finished, market-ready products and builds the systems that keep them running. As Co-Founder and CTO of [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/), he is the architect and engineer behind the company's technology: the core, the code, and the automation. His co-founder, Dian Soha, leads design. Every product PlayText has brought to market stands on what Matin builds.
 
-## Educational Background
-* **Physics and Computer Science**  
-  University of Montreal
-* **Medical Laboratory Technology**  
-  Tehran University of Medical Sciences
+## What He Can Do
+* **Complete products, single-handedly.** Mobile, web, and back-end, from first concept to public release.
+* **Architecture built to endure.** Foundations that survive rewrites, new platforms, and years of growth without breaking what users already rely on.
+* **Automation at scale.** Entire workflows taken over by systems that run without him.
+* **Tools that build the tools.** Platforms that unite app creation, store publishing, and visual assets in one place.
+* **Rapid mastery.** New technologies, AI among them, become production systems in his hands.
+
+## Where He Comes From
+Matin studied Theoretical Physics and IT, trained as a Medical Laboratory Technologist, and is now a student of Islamic Philosophy and Theology.
 
 ## Classroom Resources
-Over decades, approximately 30,000 pages of educational notes were prepared by Matin. These resources were provided to students and served as the foundation of his pedagogical approach for many years. The writings are divided into two main sections: 
+Over decades, Matin prepared approximately 30,000 pages of educational notes. Given to students, they formed the foundation of his teaching for many years and are organized in two collections:
 * [Mathematics](https://github.com/matinbavardi/cafeplanck?tab=readme-ov-file#mathematics)
 * [Physics](https://github.com/matinbavardi/cafeplanck?tab=readme-ov-file#physics)
 
-
 ## Creative Pursuits
-Beyond his technical work, Matin serves as a photographer's assistant at [Soha Photo](https://soha.photo/).  
-
-<!--
-## Recognition
-[Honour medal of Foreign Affairs](http://www.france-phaleristique.com/medaille_honneur_affaires_etrangeres.htm) - France    
-December 2001   
-Issued by France Prime Minister Jean-Pierre Raffarin, on the proposal of the Ministry of Foreign Affairs.   
-> This prestigious award is a French decoration, created at the beginning of the Third Republic, to reward outstanding services to the French cause, and to recognize acts of courage and devotion to duties performed for French citizens outside of France.
--->
+Beyond his technical work, Matin serves as a photographer's assistant at [Soha Photo](https://soha.photo/).
