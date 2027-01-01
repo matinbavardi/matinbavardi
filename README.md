@@ -3,9 +3,7 @@
 **PlayText Software Inc.**
 
 ## Summary
-Interdisciplinary software developer with an academic background in Theoretical Physics and Medical Laboratory Technology, and a Newcomer to Islamic Philosophy & Theology.
-
-Matin Bavardi turns ideas into finished, market-ready products and builds the systems that keep them running. As Co-Founder and CTO of [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/), he is the architect and engineer behind the company's technology: the core, the code, and the automation.
+Interdisciplinary software developer with an academic background in Theoretical Physics and Medical Laboratory Technology, and advanced research in Islamic Philosophy & Theology.
 
 ## Core Strengths
 * **Complete products, single-handedly.** Mobile, web, and back-end, from first concept to public release.
@@ -20,4 +18,4 @@ Over decades, I prepared approximately 30,000 pages of educational notes. Given 
 * [Physics](https://github.com/matinbavardi/cafeplanck?tab=readme-ov-file#physics)
 
 ## Creative Pursuits
-Beyond my technical work, I serve as a photographer's assistant at [Soha Photo](https://soha.photo/).
+Beyond my technical work, I serve as Studio Technical Director at [Soha Photo](https://soha.photo/).
