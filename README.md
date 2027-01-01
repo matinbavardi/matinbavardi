@@ -3,7 +3,7 @@
 
 Architect of systems that ship.
 
-Matin Bavardi turns ideas into finished, market-ready products and builds the systems that keep them running. As Co-Founder and CTO of [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/), he is the architect and engineer behind the company's technology: the core, the code, and the automation. His co-founder, Dian Soha, leads design. Every product PlayText has brought to market stands on what Matin builds.
+Matin Bavardi turns ideas into finished, market-ready products and builds the systems that keep them running. As Co-Founder and CTO of [PlayText Software Inc.](https://playtext.ca), a [BC Benefit Company](https://www.centreforsocialenterprise.com/benefit-company/), he is the architect and engineer behind the company's technology: the core, the code, and the automation.
 
 ## What He Can Do
 * **Complete products, single-handedly.** Mobile, web, and back-end, from first concept to public release.
